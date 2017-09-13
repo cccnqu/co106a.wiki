@@ -1,5 +1,5 @@
 * [課程 : 計算機結構](./)
-    * [教師：陳鍾誠](https://github.com/cccnqu/ccc/wiki/home.md)
+    * [教師：陳鍾誠](https://github.com/cccnqu/ccc/wiki/)
     * [修課須知](https://github.com/cccnqu/ccc/wiki/courseKnowhow.md)
     * [課程地圖](https://github.com/cccnqu/ccc/wiki/course.md)
     * [程式區](../)
