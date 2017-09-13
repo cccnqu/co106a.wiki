@@ -11,8 +11,8 @@
     * [5. 計算機結構](chapter5.md)
 * [補充](appendix.md)
     * [效能議題](performance.md)
-    * [管線](pipeline.md)
     * [平行](parallel.md)
+    * [Pipeline](pipeline.md)
     * [GPU](gpu.md)
     * [TPU](tpu.md)
 
