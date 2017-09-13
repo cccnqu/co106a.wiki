@@ -1,8 +1,8 @@
 # HackALU 的設計原理
 
-![[圖，HackALU 的操作表]](HackALU.png)
+![圖，HackALU 的操作表](HackALU.png)
 
-獎金題：請證明 y-x = !(x+!y) ，本題第一位答出者加學期總成績十分。
+問題：請證明 y-x = !(x+!y) 
 
 陳盈翰同學給出證明如下：
 
