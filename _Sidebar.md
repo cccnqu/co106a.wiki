@@ -9,10 +9,10 @@
     * [3. 記憶電路](chapter3.md)
     * [4. 組合語言](chapter4.md)
     * [5. 計算機結構](chapter5.md)
-* [補充](appendix.md)
-    * [效能議題](performance.md)
+* [補充:效能議題](performance.md)
     * [平行](parallel.md)
     * [Pipeline](pipeline.md)
     * [GPU](gpu.md)
     * [TPU](tpu.md)
+* [補充:Verilog](verilog.md)
 
