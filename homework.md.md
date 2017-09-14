@@ -2,6 +2,8 @@
 
 ## 第一週 (2017/09/14)
 
+http://www.nand2tetris.org/01.php
+
 本週習題
 
 ```
