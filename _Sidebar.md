@@ -10,6 +10,7 @@
     * [3. 記憶電路](chapter3.md)
     * [4. 組合語言](chapter4.md)
     * [5. 計算機結構](chapter5.md)
+    * [習題繳交](homework.md)
 * [補充:效能議題](performance.md)
     * [平行](parallel.md)
     * [Pipeline](pipeline.md)
