@@ -1,5 +1,7 @@
 # 習題作業
 
+提示： [計算機結構 (習題：Nand2tetris硬體部分) (SlideShare)](https://www.slideshare.net/ccckmit/nand2tetris-79925285)
+
 ## 第一週 (2017/09/14)
 
 http://www.nand2tetris.org/01.php
