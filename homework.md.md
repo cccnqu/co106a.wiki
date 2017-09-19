@@ -143,3 +143,10 @@ Computer.hdl -- The platform's top-most chip
 Test by running some Hack programs on the constructed chip. See more instructions below.
 ```
 
+恭喜你，這是 nand2tetris 《硬體部分》的最後一題習題，順利做到這裏的話，就代表你已經設計了一台完整的電腦了！
+
+下學期的《系統程式》才會繼續做《軟體部分》的習題。
+
+接著讓我們來看看《較複雜的現代電腦架構》，探討如何讓電腦速度《快、很快、更快》的那些方法！
+
+
