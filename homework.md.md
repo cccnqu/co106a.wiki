@@ -95,7 +95,11 @@ With this terminology in mind, this program computes the value R0*R1 and stores 
 
 Note that in the context of this program, we assume that R0>=0, R1>=0, and R0*R1<32768 (you are welcome to ponder where this limiting value comes from). Your program need not test these conditions, but rather assume that they hold.
 
-## 第 9 週習題 (2017/11/09)
+## 第 9 週 (2017/11/09)
+
+由於下週有些課程有期中考，因此不出習題，讓大家有時間念書！
+
+## 第 10 週習題 (2017/11/16)
 
 http://www.nand2tetris.org/04.php
 
@@ -108,4 +112,34 @@ I/O handling: this program illustrates low-level handling of the screen and keyb
 The program runs an infinite loop that listens to the keyboard input. When a key is pressed (any key), the program blackens the screen, i.e. writes "black" in every pixel; the screen should remain fully black as long as the key is pressed. 
 
 When no key is pressed, the program clears the screen, i.e. writes "white" in every pixel; the screen should remain fully clear as long as no key is pressed.
+
+
+## 第 11 週習題 (2017/11/23)
+
+http://www.nand2tetris.org/05.php
+
+```
+Memory.hdl	Entire RAM address space	Test this chip using Memory.tst and Memory.cmp
+```
+
+## 第 12 週習題 (2017/12/02)
+
+http://www.nand2tetris.org/05.php
+
+```
+CPU.hdl	-- The Hack CPU
+
+Recommended test files: CPU.tst and CPU.cmp. 
+Alternative test files (less thorough but do not require using the built-in DRegister): CPU-external.tst and CPU-external.cmp.
+```
+
+## 第 13 週習題 (2017/12/09)
+
+http://www.nand2tetris.org/05.php
+
+```
+Computer.hdl -- The platform's top-most chip
+
+Test by running some Hack programs on the constructed chip. See more instructions below.
+```
 
