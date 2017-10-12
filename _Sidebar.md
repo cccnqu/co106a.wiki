@@ -13,6 +13,7 @@
     * [5. 計算機結構](chapter5.md)
     * [習題繳交](homework.md)
 * [補充:效能議題](performance.md)
+    * [cache](cache.md)
     * [平行](parallel.md)
     * [Pipeline](pipeline.md)
     * [GPU](gpu.md)
