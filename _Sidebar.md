@@ -4,6 +4,7 @@
     * [課程地圖](https://github.com/cccnqu/ccc/wiki/course.md)
     * [程式區](../)
     * [教學錄影](video.md)
+    * [投影片](slide.md)
 * [Nand2tetris](nand2tetris.md)
     * [使用方法](background.md)
     * [1. 布林邏輯](chapter1.md)
