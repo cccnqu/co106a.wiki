@@ -5,6 +5,7 @@
 《計算機結構與作業系統裏》-- 資工系學生們經常搞錯的那些事兒！ | [SlideShare](https://www.slideshare.net/ccckmit/ss-70707797)
 計算機結構 (習題：Nand2tetris硬體部分) | [SlideShare](https://www.slideshare.net/ccckmit/nand2tetris-79925285)
 用20分鐘向 nand2tetris 學會設計處理器 | [SlideShare](https://www.slideshare.net/ccckmit/20-nand2tetris)
+用十分鐘瞭解 《單晶片、機器人與電子元件》 (Arduino + Raspberry Pi) | [SlideShare](https://www.slideshare.net/ccckmit/arduino-raspberry-pi-57222583)
 
 
 # 系統程式 -- 投影片
