@@ -1,5 +1,7 @@
 # 處理器效能
 
+* [現代處理器設計](http://hackfoldr.org/cpu/) -- jserv
+
 ```
 CPU 時間 = CPU 執行一個指令所需的時脈週期 / 時脈頻率
 
