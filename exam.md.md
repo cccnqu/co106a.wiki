@@ -46,7 +46,7 @@ M=M-1
 
 參考：
 
-![](https://raw.githubusercontent.com/cccnqu/co106a/9423e9dc/hackcpu.png)
+![](https://raw.githubusercontent.com/cccnqu/co106a/9423e9dc/cinstruction.png)
 
 3: 請將下列演算法改寫為低階程式（沒有 while 迴圈，改用 goto)
 
