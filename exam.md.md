@@ -1,6 +1,6 @@
 # 期末考模擬試題
 
-1. 給你 register 元件，請設計出 RAM8, 先畫電路圖，然後寫出 HackHDL 程式。
+1. 給你下列元件，請設計出 RAM8, 先畫電路圖，然後寫出 HackHDL 程式。
 
 ```
 CHIP Register {
@@ -18,8 +18,5 @@ CHIP Mux8Way16 {
 CHIP DMux8Way {
     IN in, sel[3];
     OUT a, b, c, d, e, f, g, h;
-
-    PARTS:
-    // Put your code here:
 }
 ```
