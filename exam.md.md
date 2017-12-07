@@ -38,7 +38,7 @@ CHIP RAM8 {
 ```
 @30
 D=A
-D; JLE
+D;JLE
 M=D+M
 M=M-1
 0;JMP
