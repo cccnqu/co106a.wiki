@@ -44,6 +44,10 @@ M=M-1
 0;JMP
 ```
 
+參考：
+
+![](https://raw.githubusercontent.com/cccnqu/co106a/9423e9dc/hackcpu.png)
+
 3: 請將下列演算法改寫為低階程式（沒有 while 迴圈，改用 goto)
 
 ```
@@ -58,7 +62,7 @@ while (p<24576) {
 
 5: 請寫出下列 HackCPU 控制電路中指定項目的布林式
 
-![]()
+![](https://raw.githubusercontent.com/cccnqu/co106a/9423e9dc/hackcpu.png)
 
 6: 請說明下列指令在 HackCPU 中執行時，那些指定項目布林式的值會是什麼，這會如何影響資料的流動與計算。
 * M=D+1    // 其中 D 的值目前為 3
