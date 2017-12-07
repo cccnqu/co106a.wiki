@@ -20,3 +20,15 @@ CHIP DMux8Way {
     OUT a, b, c, d, e, f, g, h;
 }
 ```
+
+RAM8 的原型定義如下
+
+```
+CHIP RAM8 {
+    IN in[16], load, address[3];
+    OUT out[16];
+
+    PARTS:
+    // Put your code here:
+}
+```
