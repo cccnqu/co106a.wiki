@@ -32,3 +32,14 @@ CHIP RAM8 {
     // Put your code here:
 }
 ```
+
+2. 請將下列組合語言翻成機器碼
+
+```
+@30
+D=A
+D; JLE
+M=D+M
+M=M-1
+0;JMP
+```
