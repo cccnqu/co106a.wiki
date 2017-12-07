@@ -5,6 +5,7 @@
     * [程式區](../)
     * [教學錄影](video.md)
     * [投影片](slide.md)
+    * [考題](exam.md)
 * [Nand2tetris](nand2tetris.md)
     * [使用方法](background.md)
     * [1. 布林邏輯](chapter1.md)
