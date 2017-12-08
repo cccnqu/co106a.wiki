@@ -58,7 +58,46 @@ while (p<24576) {
 }
 ```
 
+解答
+
+```
+    p = 16384
+loop:
+    if (p >= 24576) goto end
+    *p = -1
+    p = p + 1
+    goto loop
+end:
+
 4: 請將上述低階程式改寫為 HackCPU 的組合語言
+
+解答:
+
+```
+//    p = 16384
+@p
+M=16384
+// loop:
+(loop)
+//    if (p >= 24576) goto end
+@p
+D=M
+@24576
+D=D-A
+D;JLE
+// *p = -1
+@p
+A=M
+M=-1
+// p = p + 1
+@p
+M=M+1
+// goto loop
+@loop
+0;JMP
+// end:
+(end)
+```
 
 5: 請寫出下列 HackCPU 控制電路中指定項目的布林式
 
