@@ -68,6 +68,7 @@ loop:
     p = p + 1
     goto loop
 end:
+```
 
 4: 請將上述低階程式改寫為 HackCPU 的組合語言
 
